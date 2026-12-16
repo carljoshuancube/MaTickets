@@ -1,0 +1,17 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@theme {
+  --color-brand: #ffd21f;
+  --color-peach: #ff7a45;
+  --color-ember: #ff5a1f;
+}
+#conf-root .no-scrollbar, #conf-root.no-scrollbar { scrollbar-width: none; }
+#conf-root .no-scrollbar::-webkit-scrollbar { display: none; }
+#conf-root button { cursor: pointer; }
+#conf-root input:focus-visible, #conf-root button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@keyframes conf-in { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+.conf-in { animation: conf-in .32s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes conf-pop { 0% { transform: scale(.3); opacity: 0; } 70% { transform: scale(1.1); } 100% { transform: scale(1); opacity: 1; } }
+.conf-pop { animation: conf-pop .5s cubic-bezier(.2,.9,.3,1.2) both; }
+@media (prefers-reduced-motion: reduce) { .conf-in, .conf-pop { animation: none; } }
