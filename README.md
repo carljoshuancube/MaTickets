@@ -19,6 +19,7 @@ Demo login: `demo` / `demo`.
 - `src/conference/` – source of the Conferences module (JSX, built with `build.mjs` and injected into `index.html`).
 - `src/seatpick/` – seat picker / venue floor plan module (`window.MTSeats`), inlined in `index.html`.
 - `src/share/whatsapp-share.js` – WhatsApp share dialog shown after a merchant publishes an event (`window.MXShare`), inlined in `index.html`.
+- `src/share/pdf-share.js` – "Save ticket as PDF / send on WhatsApp" on the ticket pass (`window.MXPdf`), inlined in `index.html`.
 
 ## Notes
 
